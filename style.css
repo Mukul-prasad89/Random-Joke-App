@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+:root {
+  --bg-color: #FFF8E7;
+  --primary-color: #FFB84C;
+  --accent-color: #FF6B6B;
+  --text-color: #2E2E2E;
+  --card-bg: #FFFFFF;
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    height: 100vh;
+    
+
+}
+/* Basic Styling  */
+.margin-top{
+    margin-top: 4rem;
+}
+.flex{
+    display: flex;
+    
+}
+
+
+/* Header */
+h1{
+    text-align: center;
+    font-weight: 700;
+    font-size: 3rem;
+    
+    padding-bottom: 1rem;
+    
+    
+}
+.navbar{
+    box-shadow: rgba(0,0,0,0.1) 9px 5px 10px 0px ;
+    margin-top: 1rem;
+
+}
+
+/* Body */
+h2{
+    text-align: center;
+    margin-top: 2rem;
+    color: var(--accent-color);
+    font-weight: 700;
+}
+.parent{
+    margin: 2rem auto;
+    box-shadow: 
+  rgba(0, 0, 0, 0.05) 0px 0px 8px 0px,
+  inset rgba(0, 0, 0, 0.15) 0px 0px 8px 0px;
+
+    border: solid 1px rgba(0, 0, 0, 0.152)   ; 
+    border-radius: 3rem;
+    width: 80%;
+    height: 70vh;
+    background-color:#FFFFFF;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.btn{
+    background-color:#FF6B6B;
+    width: 16%;
+    padding: .5rem 1rem;
+    text-align: center;
+    border-radius:2rem ;
+    margin: 0 auto;
+    transition: all .3s ease-in-out;
+    color: var(--text-color);
+
+}
+.btn:hover{
+    background-color: #2E2E2E;
+    color: #FFFFFF;
+    
+}
+.btn-container{
+    margin: 0 auto;
+}
+a{
+    text-decoration: none;
+  
+    font-weight: 600;
+
+}
+.joke-container{
+    margin:0 auto;
+    color: #2E2E2E;
+    border: solid 1px var(--primary-color);
+    padding: .3rem .7rem;
+    font-weight:400 ;
+    border-radius:.4rem ;
+}
+.para{
+    line-height: 2rem;
+    padding: 2rem;
+}
+.emoji{
+    color: var(--accent-color);
+    font-size: 2rem;
+    font-weight: 700;
+}
+.laugh{
+    margin: 0 auto;
+}
+
+@media (max-width:768px){
+    .joke-container{
+        margin-inline: 2rem;
+    }
+}
